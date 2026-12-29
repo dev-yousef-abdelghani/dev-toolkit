@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Word Counter — Dev Toolkit</title><link rel="stylesheet" href="../style.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">← All tools</a>
+<header><span class="badge">DEV TOOLKIT</span><h1>📝 Word Counter</h1><p class="sub">Count words, characters, and lines as you type.</p></header>
+<div class="panel"><textarea id="t" placeholder="Type or paste your text here..."></textarea><div class="out" id="o">Words: 0 · Characters: 0 · Lines: 0</div></div>
+<footer>⭐ Built by <a href="https://github.com/dev-yousef-abdelghani">Yousef AbdElghani</a> ⭐</footer>
+</div><script>const t=document.getElementById('t');t.addEventListener('input',()=>{const v=t.value,w=v.trim()?v.trim().split(/\s+/).length:0,l=v?v.split('\n').length:0;document.getElementById('o').textContent='Words: '+w+' · Characters: '+v.length+' · Lines: '+l});</script></body></html>
