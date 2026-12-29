@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit Converter — Dev Toolkit</title><link rel="stylesheet" href="../style.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">← All tools</a>
+<header><span class="badge">DEV TOOLKIT</span><h1>📏 Unit Converter</h1><p class="sub">Convert weight, length, and temperature units.</p></header>
+<div class="panel"><input type="number" id="v" value="1"><select id="type">
+<option value="kg-lb">Kilograms → Pounds</option><option value="lb-kg">Pounds → Kilograms</option>
+<option value="cm-in">Centimeters → Inches</option><option value="in-cm">Inches → Centimeters</option>
+<option value="c-f">Celsius → Fahrenheit</option><option value="f-c">Fahrenheit → Celsius</option></select>
+<div class="out" id="o"></div></div>
+<footer>⭐ Built by <a href="https://github.com/dev-yousef-abdelghani">Yousef AbdElghani</a> ⭐</footer>
+</div><script>const v=document.getElementById('v'),ty=document.getElementById('type');function cv(){const x=parseFloat(v.value)||0,m={'kg-lb':[x*2.20462,'lb'],'lb-kg':[x/2.20462,'kg'],'cm-in':[x/2.54,'in'],'in-cm':[x*2.54,'cm'],'c-f':[x*9/5+32,'°F'],'f-c':[(x-32)*5/9,'°C']};const[r,u]=m[ty.value];document.getElementById('o').textContent='Result: '+r.toFixed(2)+' '+u}v.addEventListener('input',cv);ty.addEventListener('change',cv);cv();</script></body></html>
