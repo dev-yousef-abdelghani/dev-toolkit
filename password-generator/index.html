@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Password Generator — Dev Toolkit</title><link rel="stylesheet" href="../style.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">← All tools</a>
+<header><span class="badge">DEV TOOLKIT</span><h1>🔐 Password Generator</h1><p class="sub">Generate strong random passwords, right in your browser.</p></header>
+<div class="panel"><input type="number" id="len" value="16" min="6" max="64"><button id="btn">Generate Password</button><div class="out" id="o"></div></div>
+<footer>⭐ Built by <a href="https://github.com/dev-yousef-abdelghani">Yousef AbdElghani</a> ⭐</footer>
+</div><script>document.getElementById('btn').onclick=()=>{const len=Math.min(64,Math.max(6,+document.getElementById('len').value||16)),chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789!@#$%^&*',buf=new Uint32Array(len);crypto.getRandomValues(buf);let p='';buf.forEach(n=>p+=chars[n%chars.length]);document.getElementById('o').textContent=p};</script></body></html>
